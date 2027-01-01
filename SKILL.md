@@ -152,3 +152,26 @@ camera, colour, and caption at the same frame. Direct it as one system:
 - Crosscheck pass: mute the voice and watch; then close eyes and listen. Both
   alone must tell the same emotional arc. If they disagree, fix the layer that
   disagrees with the beat sheet target.
+
+## Adapted from comparable public repos (studied 2027-01-01)
+
+Studied for technique only; no code, text, or assets copied. Sources:
+RanOutOfTokens/mapdive-shorts, pandeymynk/map-history-video-skill,
+nobiurbhai/map-animation-shorts.
+
+- **One-take option:** a single continuous camera that starts top-down on the map
+  and dives into the scene without cuts is a valid variant of this format. Map
+  drawings must let go while the camera still looks straight down; only then tilt,
+  or flat map art overlaps the real scene.
+- **Code-only pipeline:** Canvas 2D / Three.js in headless Chrome plus ffmpeg is a
+  proven render route when AI video generation is unavailable or region-blocked.
+  Preview in browser with sound before rendering; render only when approved.
+- **Word timings from audio:** run Whisper locally for word timestamps; captions
+  pop on the spoken word from measured timings, never guessed.
+- **Synthesized sound design:** score and effects can be synthesized (Python
+  numpy/scipy) through one shared reverb/hall so layers feel like one space.
+  Generic noise whooshes and sine booms read cheap; design each effect.
+- **No half-empty frames:** in a tall frame every beat must fill the frame;
+  if half the frame is empty ground, the camera is too high or aimed wrong.
+- **Check tools before creative work:** verify Node, Chrome, ffmpeg, Python and
+  Whisper first so production never stops halfway for a missing tool.
