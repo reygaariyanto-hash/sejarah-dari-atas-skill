@@ -124,3 +124,16 @@ Run these passes in order and fix findings before delivery. Never deliver on fir
 - Fact check the payoff numbers, not just the setup: "37 elephants arrived" is the
   kind of claim that sounds sourced and is not. Every number on the title card
   needs the same two-source check as the hook.
+
+## Lesson from three-way test (Aby generate vs Claude render vs Ivy render, 2027-01-01)
+
+- Sound effects are a real advantage, not decoration: wind, crunching snow, and
+  rumble under the hook sell scale that visuals alone do not. Every beat gets one
+  diegetic effect; a silent render feels unfinished next to one with effects.
+- Voice quality is the weakest link in programmatic renders. A weird synthetic
+  voice breaks immersion faster than blocky visuals. Prefer a good TTS voice or
+  leave the middle wordless per formula rather than forcing narration.
+- Caption placement in the 23–37% zone with thick outline beat top-edge captions
+  in every comparison. This is now proven three ways, not just measured.
+- Elephants/hero objects need rounded forms; pure boxes read as toys. Even simple
+  spheres and tapered shapes raise perceived quality more than extra detail.
