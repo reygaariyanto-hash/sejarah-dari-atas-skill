@@ -87,7 +87,7 @@ Measured from the reference study (see `references/study-notes.md`):
 
 ## Measured production specs (second independent study, crosschecked)
 
-- Output 1080×1920, 30 fps, 75–95s (reference 91s), loudness about −16 LUFS.
+- Output 1080×1920, **60 fps mandatory** (Rey, 2027-01-01; render at 60, never upscale a 30 fps render and call it 60), 75–95s (reference 91s), loudness about −16 LUFS. Verify smoothness by frame-difference measurement, not container fps alone.
 - Voice only in roughly 0–32s and 71–88s. The middle (solution + climax, about
   32–70s) is wordless: music and captions only. Total narration 55–75 Indonesian
   words, sentences 2–8 words, about 1.5 words per second with real pauses.
