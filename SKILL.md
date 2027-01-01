@@ -1,0 +1,86 @@
+---
+name: sejarah-dari-atas
+description: Produce short vertical history/battle explainer videos in a top-down low-poly 3D diorama style — one impossible-sounding hook, a map that comes alive, giant kinetic captions synced word by word, numbers as drama, and a title-card payoff. Use whenever the user asks for video sejarah, perang dari atas, animasi sejarah 3D, battle explainer, kisah penaklukan, sejarah TikTok/Reels/Shorts, or wants a historical event turned into a 60–90 second vertical video, storyboard, script, or shot-by-shot prompt pack.
+---
+
+# Sejarah Dari Atas
+
+## Mission
+
+Turn one historical event into a 60–90 second vertical (9:16) video that feels like watching a living map from above. The viewer must understand the whole event — who, where, what blocked them, what impossible thing they did, how it ended — without a single talking head or paragraph of exposition.
+
+Quality bar: a viewer who knows nothing about the event can retell it correctly after one watch, and the first two seconds alone make them stop scrolling.
+
+## The locked formula
+
+Measured from the reference study (see `references/study-notes.md`):
+
+1. **Impossible hook (0–5s).** Open on the strangest true image of the event, already in motion, with a two-beat caption: setup in small white text, punch word huge in yellow, then the contradiction huge in red. Pattern: "KAPAL INI / BERLAYAR / BUKAN / DI LAUT" (this ship is sailing — not on the sea). Never open with a date, a name, or "pada zaman dahulu".
+2. **Map reveal (5–10s).** Pull back to the full map. The year appears huge. Place labels sit on the map itself, small, in-world. The viewer now knows where and when.
+3. **The obstacle (10–25s).** Show why this should be impossible: the wall that stood 1,000 years, the chain across the harbour, the numbers that don't add up (±80.000 vs ±7.000 shown on screen as opposing counters). Every claim gets a number, and every number appears on screen.
+4. **Escalation (25–45s).** Attempts fail visibly: the wall cracks, then gets patched; the fleet hits the chain and stops ("MENTOK"). Failure must be shown, not narrated.
+5. **The impossible solution (45–60s).** The hook image returns, now explained: ships climbing the hill on greased logs, sails up, oars rowing air. Count it on screen as it grows (±40 KAPAL → ±55 KAPAL). This is the spectacle beat — give it the longest continuous camera move.
+6. **Climax in waves (60–80s).** Date card ("29 MEI"), then attacks in named waves. Wave one held ("DITAHAN", blue), wave two held, then the elite unit named in red, the defender wounded, the defence breaks ("JEBOL!"), the city falls ("KOTA JATUH"). Each beat is one caption and one visible change.
+7. **Title-card payoff (80–91s).** Numbers bookend the story: "1.000 TAHUN … 53 HARI … UMURNYA 21 TAHUN". Final frame is a poster: golden title, subtitle, event name, year, and sources in small print. Hold it. No spoken CTA.
+
+## Visual rules
+
+- Top-down / high oblique camera over a low-poly 3D diorama: blocky houses with red roofs, stylised trees, painted water, miniature soldiers as instanced figures. It must read as a map that moves, not a realistic battlefield.
+- Camera is almost always moving: slow push-in on the hook, pull-back for the map reveal, tracking along the route of the impossible solution, slow orbit or drift during climax waves. Cuts follow story beats, never a fixed interval.
+- Two armies, two colours, locked for the whole video (reference: red/white attackers, blue/white defenders). Flags carry the colour coding so wide shots stay readable.
+- Scale is theatrical, not accurate: hero objects (the ship, the cannon, the wall) are oversized so the action reads on a phone.
+- Light shifts with the story: daylight for setup, dusk/night with torch points for the final assault, warm dawn glow on the title card.
+- Labels live in-world: place names on the map, unit names beside units, counters above armies. No lower-third news graphics.
+
+## Caption rules
+
+- Giant kinetic captions, upper-centre, heavy condensed sans, thick black outline, all caps.
+- Two-tier sizing: connective words small white, the punch word 2–3× larger. Colour carries meaning: yellow = wonder/scale, red = danger/contradiction/enemy blow, blue = defender holds, white = neutral fact, gold = final title only.
+- One idea per caption, maximum three words on screen. Captions land exactly on the spoken word — word-level sync, verified, never proportional timing.
+- Numbers are captions too: years, troop counts, durations appear huge at the moment they are spoken.
+
+## Voice and audio rules
+
+- Short declarative sentences, mostly 3–7 words. Present tense for action ("Temboknya retak. Lalu ditambal lagi."), past only for the bookend.
+- Slow, grave delivery with real pauses between beats; the silence before the payoff is part of the rhythm. Roughly 90–110 spoken words for a 90-second video — the picture carries the rest.
+- Music: one epic bed that builds across the whole video and resolves on the title card. Sound effects only where they mark a beat (cannon, crack, chain, crowd swell).
+- Never narrate what the caption already says word for word at the same moment more than once; voice and caption take turns leading.
+
+## Production workflow
+
+1. **Pick the event by its impossible image.** If the event has no single strange-but-true visual (ships over a hill, an army crossing a frozen sea, a bridge built in a night), it does not fit this format. Say so and suggest a better candidate.
+2. **Verify the facts first.** Dates, numbers, names, and the famous claim itself, from at least two independent sources. Mark disputed numbers with ± on screen, exactly as the format does. List sources for the end card.
+3. **Write the beat sheet** using `templates/beat-sheet.md`: seven beats, each with timestamp range, caption text, voice line, camera move, and the one visible change.
+4. **Lock the palette and army colours** before any generation. Write them into every prompt verbatim.
+5. **Generate or build shot by shot**, one beat per shot, keeping the diorama style, camera height, and colour coding identical across shots. Route real AI video generation through whichever tool the user has; keep prompts in English, one final version per shot, with duration and camera stated explicitly.
+6. **Assemble**: voice first, captions synced to word timestamps, music bed under, beat sound effects last.
+7. **QC before delivery** with the checklist below. Watch the full render, not thumbnails.
+
+## Quality checklist
+
+- [ ] First 2 seconds show the impossible image already moving, with the contradiction caption.
+- [ ] A first-time viewer can retell who/where/obstacle/solution/outcome after one watch.
+- [ ] Every number spoken also appears on screen; disputed numbers carry ±.
+- [ ] Army colours never swap; wide shots still readable at phone size.
+- [ ] Captions max 3 words, punch word oversized, colour meaning consistent, word-level sync verified against the audio.
+- [ ] Camera moves in every shot; cuts land on story beats, not a metronome.
+- [ ] Failure is shown before the solution; the solution beat gets the longest camera move.
+- [ ] Final frame is a held title card with event, year, and sources.
+- [ ] Facts checked against two sources; nothing invented for drama.
+- [ ] Full render watched start to finish before sending.
+
+## Common failures
+
+- **Opening with context.** Date/name first kills the hook. The strange image is the opening; context is beat two.
+- **Caption soup.** Full sentences on screen, or captions trailing the voice. Three words, on the word.
+- **Realistic battle footage.** Photoreal soldiers break the living-map readability. Low-poly diorama or nothing.
+- **Numbers only in voice.** If a number matters, it is huge on screen.
+- **Solution without failure.** The impossible trick only lands after the normal way visibly fails.
+- **Colour drift between generated shots.** Restate palette and army colours in every single prompt.
+- **Copying the reference.** The formula is reusable; the creator's script, scenes, music, watermark, and exact captions are not.
+
+## Boundaries
+
+- Original script, original scenes, original music. Historical facts are free; another creator's expression of them is not.
+- Do not present disputed or legendary numbers as exact. Use ± and cite sources on the end card.
+- Do not generate before the user approves the beat sheet when generation costs credits; state the credit cost first.
