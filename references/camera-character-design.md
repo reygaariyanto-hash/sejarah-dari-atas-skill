@@ -110,3 +110,17 @@ Run these passes in order and fix findings before delivery. Never deliver on fir
    reference; formula reused, expression original.
 9. **Full-watch pass:** watch the final render start to finish at phone size before
    sending. Thumbnails and contact sheets are not proof.
+
+## Lesson from first test render (Hannibal 10s, 2027-01-01)
+
+- Captions pasted at the very top edge (about 2–8% of frame height) read as an
+  afterthought and collide with platform UI. The caption block belongs at 23–37%
+  of frame height, punch word genuinely huge. Counters must be caption-sized, not
+  footnote-sized; a tiny ±46.000 under the punch word is invisible at phone size.
+- A close cinematic hero shot is not a map. If the first 40% never pulls back to
+  geography, the format is broken even when individual frames look good.
+- Detailed realistic figures drift away from peg-figure readability; keep figures
+  miniature and colour-blocked even when the generator wants detail.
+- Fact check the payoff numbers, not just the setup: "37 elephants arrived" is the
+  kind of claim that sounds sourced and is not. Every number on the title card
+  needs the same two-source check as the hook.
