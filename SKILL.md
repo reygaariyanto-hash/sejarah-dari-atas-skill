@@ -115,3 +115,17 @@ Measured from the reference study (see `references/study-notes.md`):
   fallback; 2.5D layers last fallback. If rendering is impossible, deliver storyboard,
   asset list, and per-shot prompts, and say plainly no video was made.
 - No gore: force is shown through crowds, debris, flags, and colour spreading.
+
+## Voiceover emotion direction
+
+Narration must carry emotion, not just information. Direct every line:
+- Hook: hushed wonder, slightly slower, as if the narrator cannot believe it either.
+- Obstacle: weight and dread; numbers spoken like a verdict.
+- Dead end: flat, quiet, almost resigned; then silence.
+- Solution reveal: rising energy, pride, momentum.
+- Climax waves: tension building each wave, release on the break.
+- Payoff: reverent, slow, name spoken like it matters.
+Technical: use a TTS voice that supports emotion/style prompts, or a human take.
+Vary pace and pitch per beat; never one flat read. Pauses are emotional beats.
+If the available voice cannot emote, shorten narration to hook + payoff only and
+let music/effects carry the rest; a flat full narration is worse than silence.
