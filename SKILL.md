@@ -129,3 +129,26 @@ Technical: use a TTS voice that supports emotion/style prompts, or a human take.
 Vary pace and pitch per beat; never one flat read. Pauses are emotional beats.
 If the available voice cannot emote, shorten narration to hook + payoff only and
 let music/effects carry the rest; a flat full narration is worse than silence.
+
+## Emotion must match frame and situation (expanded)
+
+Emotion is not a voice setting; it is synchronised across voice, music, effects,
+camera, colour, and caption at the same frame. Direct it as one system:
+- Every beat has an emotional target written in the beat sheet (wonder, dread,
+  resignation, pride, tension, release, reverence) and every layer must agree.
+  A proud line over a dim frame, or a dread line over bright music, is a defect.
+- Voice emotion lands on the frame it describes: the gasp on the reveal frame,
+  the flat dead-end line on the frame movement stops, the name on the title frame.
+  Offset by more than about 0.3s reads as dubbing, not narration.
+- Camera speed is emotion: slow push = dread/wonder, tracking at object speed =
+  pride/momentum, held frame = resignation, pull-back = reverence.
+- Colour grade is emotion: daylight setup, dim dead end, bright solution, torch
+  night climax, golden payoff. Grade changes on beat frames, never gradually
+  across a beat.
+- Caption colour is emotion: yellow wonder, red danger, blue held, gold reverence.
+  Caption punch lands with the voice stress and the effect hit, same frame.
+- Effects are emotion: silence before the reveal, rumble under dread, crowd swell
+  on release. Music layers enter/exit on beat frames.
+- Crosscheck pass: mute the voice and watch; then close eyes and listen. Both
+  alone must tell the same emotional arc. If they disagree, fix the layer that
+  disagrees with the beat sheet target.
