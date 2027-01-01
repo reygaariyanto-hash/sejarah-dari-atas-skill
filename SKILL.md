@@ -84,3 +84,34 @@ Measured from the reference study (see `references/study-notes.md`):
 - Original script, original scenes, original music. Historical facts are free; another creator's expression of them is not.
 - Do not present disputed or legendary numbers as exact. Use ± and cite sources on the end card.
 - Do not generate before the user approves the beat sheet when generation costs credits; state the credit cost first.
+
+## Measured production specs (second independent study, crosschecked)
+
+- Output 1080×1920, 30 fps, 75–95s (reference 91s), loudness about −16 LUFS.
+- Voice only in roughly 0–32s and 71–88s. The middle (solution + climax, about
+  32–70s) is wordless: music and captions only. Total narration 55–75 Indonesian
+  words, sentences 2–8 words, about 1.5 words per second with real pauses.
+- Caption cards change about every 3s, 27–30 cards total. Caption block sits at
+  23–37% of frame height; keep that zone free of key action. Two-step cards: small
+  white setup line first, punch line lands 0.5–0.7s later, setup stays on screen.
+  Heavy condensed sans (Barlow Condensed ExtraBold class), dark outline about 12px
+  at 1080 width. Colours: yellow #FFC84A wonder/number, red #FF5A48 danger/collapse,
+  blue #7DB4FF defender holds, white neutral, gold serif (Cinzel class) final title
+  only — the only serif in the video.
+- Counts animate upward in 3–4 steps about 0.6s apart and turn yellow on the final
+  value. Estimates carry ± plus a tiny note naming whose estimate.
+- Transitions: one cloud wipe near 5s into the map; about 4 hard cuts total (near
+  17, 32, 48, 65s); everything else is continuous camera flight. Music drops almost
+  to silence at the dead end (about 28–29s), fuller section enters at the solution
+  reveal (about 32.5s), second hit at the climax date card (about 48.5s, black card
+  about 0.5s).
+- The hook is explained at 30–40% of runtime. The payoff name/epithet never appears
+  before 85% of runtime; an early figure label is allowed only if it does not give
+  the epithet away.
+- Source panel: translucent dark band lower third, event + year + sources, held at
+  least 3s on the title card.
+- Build route: one master map, assets built once and instanced (terrain, buildings,
+  trees, figures, flags, vehicles). Blender Python preferred; Three.js frame capture
+  fallback; 2.5D layers last fallback. If rendering is impossible, deliver storyboard,
+  asset list, and per-shot prompts, and say plainly no video was made.
+- No gore: force is shown through crowds, debris, flags, and colour spreading.
