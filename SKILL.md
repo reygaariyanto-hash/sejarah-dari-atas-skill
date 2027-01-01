@@ -175,3 +175,10 @@ nobiurbhai/map-animation-shorts.
   if half the frame is empty ground, the camera is too high or aimed wrong.
 - **Check tools before creative work:** verify Node, Chrome, ffmpeg, Python and
   Whisper first so production never stops halfway for a missing tool.
+
+## Lessons from Yi Sun-sin render (Rey verdict, 2027-01-01)
+
+Rey judged the 57.6s Aby assembly: "Jelek di bagian subtitle sama ga ada voice overnya, gaya style subtitlenya jelek" (the subtitles are ugly, there is no voiceover, the subtitle style is ugly). Locked corrections:
+- **Voiceover is mandatory, not optional.** A wordless middle is fine; a video with no narration at all is a defect, even if the local TTS route is blocked. If the generator side has no TTS, the editor side adds the voice. Never ship silent narration as a finished video.
+- **Subtitle style must match the reference, not generic bold text.** Heavy condensed sans, very thick black outline, two-tier sizing with the punch word 2-3x the setup line, block inside the 23-37% zone. Flat single-size bold captions with thin outline read as cheap and were rejected.
+- **Generate clean, caption in edit.** AI clips must come back with no baked text at all, so captions, counters, and title can be restyled without regenerating. Baked-in captions lock in a bad style.
